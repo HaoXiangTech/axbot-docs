@@ -39,7 +39,7 @@ AXBot 的主要功能包括：
 
     自 2025年7月 开始，AXBot 开发团队在 AXBot 的基础上推出了 AXBot Lite（轻量版）。
 
-    AXBot Lite 的主要目标是专注于核心功能，提供更加便捷和轻量化的用户体验。同时，AXBot Lite 支持更多的平台，包括黑盒语言和KOOK。
+    AXBot Lite 的主要目标是专注于核心功能，提供更加便捷和轻量化的用户体验。同时，AXBot Lite 支持更多的平台，包括黑盒语音和 KOOK。
 
     如何邀请，具体支持哪些平台，如何使用等，会在后面介绍。
 
@@ -92,10 +92,9 @@ AXBot Lite 在如下平台中提供服务，你可以点击对应的链接进行
 
 AXBot 作为一个数据机器人，使用的数据来源多种多样。包括但不限于：
 
-- 玩家个人数据来自 Gaijin 官方展示的玩家公开数据，从 WT Assistant APP / 游戏客户端 中获取
-- 头像，头像框，勋章，载具等数据来自开源拆包库 [https://github.com/gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine)
-- WIKI 数据来自 [战争雷霆 WIKI 中文站](https://wiki.biligame.com/warthunder)
-- 战雷梗图来源于网络，由网友提供并在群中审核，收集，上传
+- 玩家个人数据来自 Gaijin 官方展示的玩家公开数据，从游戏客户端公开接口中获取
+- 头像、头像框、勋章、载具等数据来自开源拆包库 [https://github.com/gszabi99/War-Thunder-Datamine](https://github.com/gszabi99/War-Thunder-Datamine)
+- 战雷梗图来自「战雷小助手」梗图库，收集自网络
 
 !!! info "数据归属权说明"
 
